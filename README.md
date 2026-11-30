@@ -1,5 +1,7 @@
 # FastMart & Grocery Delivery Performance Analysis
 
+**[View Full Report (PDF)](delivery_performance_report.pdf)**
+
 ## Project Overview
 
 Analyzed approximately 12,500 deliveries and 59,000 items across four FastMart and grocery stores in the Cincinnati market to identify opportunities to improve delivery performance.
